@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+.mobile {
+    width: 220px;
+    margin: auto;
+}
+
+.box {
+    border: 2px solid black;
+    padding: 15px;
+    margin: 5px 0;
+}
+
+.desktop {
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.logo {
+    grid-column: span 3;
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.menu {
+    border: 2px solid black;
+    padding: 15px;
+}
+
+.item {
+    border: 2px solid black;
+    padding: 30px;
+}
+
+.footer {
+    grid-column: span 3;
+    border: 2px solid black;
+    padding: 15px;
+}
